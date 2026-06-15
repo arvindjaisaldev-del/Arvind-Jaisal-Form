@@ -1,0 +1,5 @@
+/* Global reset — all other styles loaded via App component */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: #0a0e1a; }
+#root { display: contents; }

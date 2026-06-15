@@ -1,0 +1,21 @@
+{
+  "name": "Arvind Jaisal Web Solutions",
+  "short_name": "AJWS",
+  "description": "Premium website development agency in Varanasi. Fast, responsive, conversion-focused websites starting at ₹1999.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e1a",
+  "theme_color": "#d4a843",
+  "orientation": "portrait-primary",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity"],
+  "keywords": ["web development", "website", "Varanasi", "Arvind Jaisal"]
+}
